@@ -107,7 +107,7 @@ const CONFIG = {
   },
 
   resume: {
-    fileUrl: 'https://s3.eu-west-1.amazonaws.com/amzn-s3-https-oricha.github.io-050451388777-eu-west-1-an/Karel_Muniz_+.pdf',
+    fileUrl: 'https://public-cv.s3.eu-west-1.amazonaws.com/Karel_Muniz__.pdf',
   },
 
   skills: [
